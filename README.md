@@ -4,11 +4,6 @@
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=Building+apps+with+Flutter+%26+Firebase;Full-stack+with+ASP.NET+Core+%26+Next.js;Learning+DevOps%2C+CI%2FCD+%26+Cloud;Design-minded+developer+from+Sri+Lanka+%F0%9F%87%B1%F0%9F%87%B0" alt="typing"/></a>
 </p>
 
-<p align="center">
-  <a href="mailto:sankhajadm@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <img src="https://komarev.com/ghpvc/?username=SankhajaRanathunga&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" alt="views"/>
-</p>
-
 ### 👋 About
 
 ```dart
